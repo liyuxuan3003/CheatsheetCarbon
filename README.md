@@ -13,15 +13,8 @@ CheatsheetCarbon是LumosLaTeX计划的一部分：https://github.com/liyuxuan300
 ## 主要特点
 
 - 基于`extarticle`，8pt字体，A4横向，5mm统一边距。
-- `\makemain`和`\makeend`命令包裹正文，自动启用多列排版。
-- 紧凑标题间距和段间距，最大化页面利用率。
+- 预配置`multicol`，紧凑标题间距和段间距，最大化页面利用率。
 - 默认加载`hyperref`引入超链接。
-
-## 文档选项
-
-| 选项 | 默认值 | 说明 |
-|------|--------|------|
-| `columns=` | `3` | 多列数量 |
 
 ## 引入方式
 
@@ -42,14 +35,3 @@ git submodule add git@github.com:liyuxuan3003/CheatsheetCarbon.git cheatsheet-ca
 ```latex
 \documentclass{cheatsheet-carbon}
 ```
-
-## 自定义命令
-
-### `\makemain`、`\makeend`
-
-文档主体开始与结束命令。
-
-| 命令 | 说明 |
-|------|------|
-| `\makemain` | 开始多列排版 |
-| `\makeend` | 结束多列排版 |

@@ -7,16 +7,6 @@
 \RequirePackage{xparse}
 
 % -------------------------------- %
-% Load package <kvoptions> : Process key value options
-\RequirePackage{kvoptions}
-% Define kvoptions prefix
-\SetupKeyvalOptions{family=carbon,prefix=carbon@}
-% Define key
-\DeclareStringOption[3]{columns}
-% Process key
-\ProcessKeyvalOptions{carbon}
-
-% -------------------------------- %
 % Load document class <extarticle>
 % 8pt          -> Use 8pt font size
 % a4paper      -> Use A4 Paper
@@ -37,12 +27,6 @@
 % Set column separation and rule
 \setlength{\columnsep}{12pt}
 \setlength{\columnseprule}{0.2pt}
-
-% Command to begin multi-column layout
-\NewDocumentCommand{\makemain}{}{\begin{multicols}{\carbon@columns}}
-
-% Command to end multi-column layout
-\NewDocumentCommand{\makeend}{}{\end{multicols}}
 
 % -------------------------------- %
 % Load Package <hyperref> : Hyperlinks for ref/cite/toc
